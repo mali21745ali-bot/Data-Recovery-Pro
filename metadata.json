@@ -1,0 +1,6 @@
+{
+  "name": "Data Recovery Pro",
+  "description": "Smart File Recovery Android app featuring a Premium 3D Blue & Purple design, Dark and Light modes, Quick and Deep storage scanning, file preview, and verified MediaStore/SAF recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

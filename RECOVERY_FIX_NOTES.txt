@@ -1,0 +1,15 @@
+Data Recovery Pro - Recovery verification patch
+
+Files changed:
+- app/src/main/java/com/example/data/scanner/StorageRecoveryEngine.kt
+
+Changes:
+1. Removed the unconditional writtenBytes > 0 success requirement. A legitimately empty source file can now pass if its output is actually verified.
+2. Replaced AssetFileDescriptor.length()-based verification with a full streaming read-back through ContentResolver for content:// destinations. This handles SAF/OEM providers that return UNKNOWN_LENGTH (-1), and confirms the output URI is readable and has exactly the number of bytes written.
+3. Retained exact size comparison when a non-negative source size is known.
+4. MediaStore recovery now checks that clearing IS_PENDING actually updates a row before reporting the destination as successful.
+
+Important:
+- This patch fixes a concrete verification weakness found in the supplied source. It does not establish that every scan result is readable or genuinely deleted/recoverable.
+- The project archive did not include gradle-wrapper.jar and this environment has no installed Gradle executable, so an Android build and device test could not be run here.
+- Test on a physical device and check the failure message if success count remains zero; inaccessible source URIs and permission-restricted trashed files will still correctly fail.

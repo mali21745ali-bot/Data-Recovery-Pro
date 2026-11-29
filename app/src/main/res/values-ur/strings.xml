@@ -1,0 +1,294 @@
+<resources>
+    <string name="app_name">Data Recovery Pro</string>
+    <string name="app_subtitle">اسمارٹ فائل ریکوری</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ہوم</string>
+    <string name="nav_scan">اسکین</string>
+    <string name="nav_recovery">ریکوری</string>
+    <string name="nav_history">ہسٹری</string>
+    <string name="nav_settings">سیٹنگز</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">واپس</string>
+    <string name="action_cancel">منسوخ کریں</string>
+    <string name="action_done">مکمل</string>
+    <string name="action_close">بند کریں</string>
+    <string name="action_grant">اجازت دیں</string>
+    <string name="action_select_folder">فولڈر منتخب کریں</string>
+    <string name="action_preview">پیش نظارہ</string>
+    <string name="action_recover">بحال کریں</string>
+    <string name="action_clear">صاف کریں</string>
+    <string name="action_delete">حذف کریں</string>
+
+    <!-- Storage Status -->
+    <string name="storage_status_granted">اسٹوریج تیار ہے</string>
+    <string name="storage_status_limited">اجازت درکار ہے</string>
+    <string name="storage_status_saf_ready">SAF فولڈر منسلک ہے</string>
+    <string name="storage_banner_title_granted">میڈیا اسٹور اور اسٹوریج منسلک ہیں</string>
+    <string name="storage_banner_subtitle_granted">تصاویر، ویڈیوز، دستاویزات اور آڈیو اسکین کرنے کے لیے تیار ہے۔</string>
+    <string name="storage_banner_title_limited">اسٹوریج یا SAF رسائی فعال کریں</string>
+    <string name="storage_banner_subtitle_limited">اصلی فائلیں اسکین کرنے کے لیے میڈیا کی اجازت دیں یا فولڈر منتخب کریں۔</string>
+    <string name="storage_add_saf_folder">SAF اسکین فولڈر شامل کریں</string>
+    <string name="storage_saf_linked_count">%1$d SAF فولڈر منسلک</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_quick_scan_title">کوئیک اسکین</string>
+    <string name="home_quick_scan_subtitle">سسٹم کوڑے دان، .trashed فائلوں اور قابل رسائی کیشے کا تیز اسکین</string>
+    <string name="home_quick_scan_cta">کوئیک اسکین شروع کریں</string>
+    <string name="home_deep_scan_title">ڈیپ اسکین</string>
+    <string name="home_deep_scan_subtitle">کوڑے دان، .thumbnails، .Statuses، SAF فولڈرز اور خفیہ کیشے کا مکمل اسکین</string>
+    <string name="home_deep_scan_cta">ڈیپ اسکین شروع کریں</string>
+    <string name="home_categories_title">ریکوری کیٹیگریز</string>
+    <string name="home_recent_scans_title">حالیہ اسکین</string>
+    <string name="home_recovery_history_title">ریکوری ہسٹری</string>
+    <string name="home_view_all">سب دیکھیں</string>
+    <string name="home_no_recent_scans">ابھی تک کوئی اسکین نہیں ہوا۔ شروع کرنے کے لیے کوئیک یا ڈیپ اسکین چلائیں۔</string>
+    <string name="home_no_recovery_history">بحال اور تصدیق شدہ فائلیں یہاں نظر آئیں گی۔</string>
+    <string name="home_files_count_format">%1$d فائلیں</string>
+
+    <!-- Categories -->
+    <string name="category_all">سب</string>
+    <string name="category_photos">تصاویر</string>
+    <string name="category_videos">ویڈیوز</string>
+    <string name="category_documents">دستاویزات</string>
+    <string name="category_audio">آڈیو</string>
+
+    <!-- Scan Launcher & Scanning Screen -->
+    <string name="scan_launcher_title">اسمارٹ اسکین انجن</string>
+    <string name="scan_launcher_subtitle">اسکین کی گہرائی اور فائل کی قسم منتخب کریں</string>
+    <string name="scan_target_category">مطلوبہ کیٹیگری</string>
+    <string name="scan_in_progress_quick">کوئیک اسکین جاری ہے</string>
+    <string name="scan_in_progress_deep">ڈیپ اسکین جاری ہے</string>
+    <string name="scan_completed">اسکین مکمل</string>
+    <string name="scan_cancelled">اسکین منسوخ</string>
+    <string name="scan_files_examined">جائزہ لی گئی فائلیں</string>
+    <string name="scan_images_found">ملی تصاویر</string>
+    <string name="scan_videos_found">ملی ویڈیوز</string>
+    <string name="scan_documents_found">ملی دستاویزات</string>
+    <string name="scan_audio_found">ملی آڈیو</string>
+    <string name="scan_cancel_button">اسکین منسوخ کریں</string>
+    <string name="scan_view_results">نتائج دیکھیں (%1$d)</string>
+    <string name="scan_current_source">اسکین ہو رہا ہے: %1$s</string>
+
+    <!-- Recovery Results Screen -->
+    <string name="results_title">ریکوری نتائج</string>
+    <string name="results_select_all">سب منتخب کریں</string>
+    <string name="results_deselect_all">انتخاب ختم کریں</string>
+    <string name="results_filter">فلٹر</string>
+    <string name="results_sort">ترتیب</string>
+    <string name="results_sort_date_desc">تازہ ترین پہلے</string>
+    <string name="results_sort_size_desc">سب سے بڑی پہلے</string>
+    <string name="results_sort_name_asc">نام (A–Z)</string>
+    <string name="results_recover_selected">منتخب بحال کریں (%1$d)</string>
+    <string name="results_empty_title">کوئی حذف شدہ یا کیشے فائل نہیں ملی</string>
+    <string name="results_empty_subtitle">اینڈرائیڈ مستقل حذف شدہ فائلوں تک براہ راست ڈسک رسائی روکتا ہے سوائے سسٹم کوڑے دان، .thumbnails یا کیشے کے۔ خفیہ فولڈرز چیک کرنے کے لیے SAF کے ذریعے DCIM یا Android/media منتخب کریں، یا تمام فائلیں اسکین کریں۔</string>
+    <string name="results_selected_summary">%1$d منتخب • %2$s</string>
+    <string name="results_trashed_badge">کوڑے دان</string>
+    <string name="results_cache_badge">کیشے</string>
+    <string name="results_saf_badge">SAF</string>
+    <string name="results_mediastore_badge">میڈیا اسٹور</string>
+    <string name="scan_scope_title">اسکین کا دائرہ</string>
+    <string name="scan_scope_deleted_only">حذف شدہ، کوڑے دان اور کیشے</string>
+    <string name="scan_scope_deleted_desc">موجودہ گیلری فائلوں کو چھوڑ کر صرف کوڑے دان، .trashed، .thumbnails اور کیشے اسکین کرتا ہے</string>
+    <string name="scan_scope_all_storage">تمام ڈیوائس اسٹوریج</string>
+    <string name="scan_scope_all_desc">کوڑے دان اور کیشے کے ساتھ موجودہ میڈیا فائلیں بھی شامل کرتا ہے</string>
+    <string name="results_source_all">سب نتائج</string>
+    <string name="results_source_deleted">کوڑے دان / حذف شدہ</string>
+    <string name="results_source_cache">کیشے / خفیہ</string>
+    <string name="results_source_active">موجودہ میڈیا</string>
+    <string name="results_empty_grant_permission_cta">میڈیا تک رسائی کی اجازت دیں</string>
+    <string name="results_empty_select_saf_cta">خفیہ / اسٹوریج فولڈر منتخب کریں (SAF)</string>
+    <string name="results_empty_scan_all_cta">تمام ڈیوائس فائلیں اسکین کریں</string>
+
+    <!-- File Preview Screen -->
+    <string name="preview_title">فائل پیش نظارہ</string>
+    <string name="preview_file_name">فائل کا نام</string>
+    <string name="preview_file_size">فائل کا سائز</string>
+    <string name="preview_format">فارمیٹ</string>
+    <string name="preview_source">ذریعہ</string>
+    <string name="preview_modified_date">ترمیم کی تاریخ</string>
+    <string name="preview_dimensions">تفصیلات / ریزولوشن</string>
+    <string name="preview_eligibility">بحالی کی اہلیت</string>
+    <string name="preview_eligible_ready">اہل • فائل اسٹریم کی تصدیق ہو گئی</string>
+    <string name="preview_eligible_unavailable">دستیاب نہیں • فائل پڑھی نہیں جا سکی</string>
+    <string name="preview_recover_this">یہ فائل بحال کریں</string>
+    <string name="preview_play">چلائیں</string>
+    <string name="preview_pause">روکیں</string>
+    <string name="preview_video_error">یہ ویڈیو فارمیٹ اس ڈیوائس پر نہیں چل سکا۔</string>
+    <string name="preview_audio_track">آڈیو ٹریک پیش نظارہ</string>
+    <string name="preview_document_info">دستاویز کی معلومات اور متن</string>
+    <string name="preview_not_found">فائل کی تفصیلات نہیں ملیں۔</string>
+
+    <!-- Recovery Progress Screen -->
+    <string name="progress_title">ریکوری پیشرفت</string>
+    <string name="progress_recovering">فائلیں بحال اور تصدیق کی جا رہی ہیں…</string>
+    <string name="progress_finished">ریکوری مکمل</string>
+    <string name="progress_current_file">جاری ہے: %1$s</string>
+    <string name="progress_success_count">تصدیق شدہ محفوظ</string>
+    <string name="progress_failed_count">ناکام</string>
+    <string name="progress_destination">ریکوری منزل</string>
+    <string name="progress_view_history">ریکوری ہسٹری دیکھیں</string>
+    <string name="progress_back_to_results">نتائج پر واپس جائیں</string>
+
+    <!-- History Screen -->
+    <string name="history_title">ہسٹری</string>
+    <string name="history_tab_recoveries">بحال شدہ فائلیں</string>
+    <string name="history_tab_scans">اسکین سیشنز</string>
+    <string name="history_clear_confirm_title">ہسٹری صاف کریں؟</string>
+    <string name="history_clear_confirm_body">اس سے مقامی Room ڈیٹا بیس سے اسکین اور ریکوری لاگز حذف ہو جائیں گے۔ اسٹوریج پر محفوظ فائلیں محفوظ رہیں گی۔</string>
+    <string name="history_status_success">تصدیق شدہ</string>
+    <string name="history_status_failed">ناکام</string>
+    <string name="history_scan_quick_label">کوئیک اسکین</string>
+    <string name="history_scan_deep_label">ڈیپ اسکین</string>
+    <string name="history_scan_summary">%1$d جانچیں • %2$d ملیں</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">سیٹنگز</string>
+    <string name="settings_appearance_section">ظاہری شکل</string>
+    <string name="settings_theme_dark">ڈارک موڈ</string>
+    <string name="settings_theme_light">لائٹ موڈ</string>
+    <string name="settings_theme_system">سسٹم ڈیفالٹ</string>
+    <string name="settings_theme_preview_title">تھیم پیش نظارہ</string>
+    <string name="settings_theme_preview_subtitle">الیکٹرک بلیو اور ڈیپ وائلٹ 3D پیلیٹ</string>
+    <string name="settings_general_section">ترجیحات اور اسٹوریج</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_language_system">سسٹم ڈیفالٹ</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ur">اردو (Urdu RTL)</string>
+    <string name="settings_scan_prefs">اسکین کی ترجیحات</string>
+    <string name="settings_scan_include_thumbs">تھمب نیلز اور پیش نظارہ شامل کریں</string>
+    <string name="settings_scan_include_caches">ڈیپ اسکین میں ایپ کیشے اسکین کریں</string>
+    <string name="settings_scan_min_size">انتہائی چھوٹی فائلیں نظر انداز کریں (&lt; 4 KB)</string>
+    <string name="settings_recovery_destination">ریکوری منزل</string>
+    <string name="settings_default_destination">Downloads/DataRecoveryPro</string>
+    <string name="settings_reset_destination">ڈیفالٹ پر بحال کریں</string>
+    <string name="settings_storage_permissions">اسٹوریج کی اجازتیں</string>
+    <string name="settings_recovery_history">ریکوری ہسٹری</string>
+    <string name="settings_about_section">قانونی اور معلومات</string>
+    <string name="settings_privacy_policy">رازداری کی پالیسی</string>
+    <string name="settings_privacy_policy_body">Data Recovery Pro مکمل طور پر آپ کی ڈیوائس پر مقامی طور پر کام کرتا ہے۔ اسکین شدہ فائلوں کا ڈیٹا اور ریکوری لاگز آپ کے نجی مقامی Room ڈیٹا بیس اور DataStore میں محفوظ رہتے ہیں۔ کوئی فائل باہر اپ لوڈ نہیں کی جاتی۔</string>
+    <string name="settings_about_app">ایپ کے بارے میں</string>
+    <string name="settings_about_body">Data Recovery Pro v1.0\nاسمارٹ فائل ریکوری ایپ جو Jetpack Compose، Material 3، Room، DataStore، MediaStore اور Storage Access Framework کے ساتھ بنائی گئی ہے۔</string>
+    <string name="settings_color_electric_blue">الیکٹرک بلیو</string>
+    <string name="settings_color_royal_blue">رائل بلیو</string>
+    <string name="settings_color_deep_violet">ڈیپ وائلٹ</string>
+    <string name="settings_color_purple">پرپل</string>
+    <string name="settings_current_recovery_path">موجودہ ریکوری راستہ</string>
+    <string name="settings_change_destination">منزل تبدیل کریں</string>
+    <string name="settings_toggle_on">آن</string>
+    <string name="settings_toggle_off">آف</string>
+    <string name="settings_about_support_section">معلومات اور سپورٹ</string>
+    <string name="settings_app_version">ایپ ورژن</string>
+    <string name="settings_send_feedback">رائے بھیجیں</string>
+    <string name="settings_feedback_subject">Data Recovery Pro فیڈبیک (v%1$s)</string>
+    <string name="settings_feedback_body">السلام علیکم Data Recovery Pro ٹیم،\n\nمیری رائے:\n</string>
+    <string name="settings_feedback_no_email_title">رائے بھیجیں</string>
+    <string name="settings_feedback_no_email_body">اس ڈیوائس پر کوئی ای میل ایپ موجود نہیں ہے۔ آپ support@datarecoverypro.app پر رابطہ کر سکتے ہیں۔</string>
+    <string name="settings_share_app">ایپ شیئر کریں</string>
+    <string name="settings_share_app_text">گوگل پلے پر Data Recovery Pro دیکھیں: https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="settings_share_chooser_title">Data Recovery Pro شیئر کریں</string>
+
+    <!-- WhatsApp Recovery Module -->
+    <string name="whatsapp_card_title">واٹس ایپ ریکوری</string>
+    <string name="whatsapp_card_subtitle">قابل رسائی واٹس ایپ میڈیا بحال کریں</string>
+    <string name="whatsapp_card_cta">اسکین کریں</string>
+    <string name="whatsapp_card_badge">میڈیا اور بیک اپ</string>
+    <string name="whatsapp_screen_title">واٹس ایپ ریکوری</string>
+    <string name="whatsapp_screen_subtitle">اسکوپڈ اسٹوریج اور SAF اسکینر • منزل: DataRecoveryPro/WhatsAppRecovered/</string>
+    <string name="whatsapp_tab_media">تمام واٹس ایپ میڈیا</string>
+    <string name="whatsapp_tab_backups">مقامی بیک اپ کی معلومات</string>
+
+    <string name="whatsapp_cat_media">تمام واٹس ایپ میڈیا</string>
+    <string name="whatsapp_cat_photos">واٹس ایپ تصاویر</string>
+    <string name="whatsapp_cat_videos">واٹس ایپ ویڈیوز</string>
+    <string name="whatsapp_cat_audio">واٹس ایپ آڈیو</string>
+    <string name="whatsapp_cat_documents">واٹس ایپ دستاویزات</string>
+
+    <string name="whatsapp_scan_button">واٹس ایپ میڈیا اسکین کریں</string>
+    <string name="whatsapp_scan_cancel">اسکین منسوخ کریں</string>
+    <string name="whatsapp_scanning_source">اسکین ہو رہا ہے: %1$s</string>
+    <string name="whatsapp_select_folder_button">واٹس ایپ فولڈر منتخب کریں</string>
+    <string name="whatsapp_linked_folders_badge">%1$d واٹس ایپ SAF فولڈر</string>
+    <string name="whatsapp_permission_banner_title">میڈیا کی اجازت دیں یا واٹس ایپ فولڈر منتخب کریں</string>
+    <string name="whatsapp_permission_banner_body">Android 11+ پر واٹس ایپ فائلیں Android/media/com.whatsapp/WhatsApp/Media/ یا واٹس ایپ بزنس میں محفوظ کرتا ہے۔ میڈیا کی اجازت دیں یا SAF کے ذریعے فولڈر منتخب کریں۔</string>
+    <string name="whatsapp_empty_media_title">ابھی تک کوئی قابل رسائی واٹس ایپ میڈیا نہیں ملا</string>
+    <string name="whatsapp_empty_media_subtitle">اسکین شروع کریں یا Storage Access Framework کے ذریعے WhatsApp/Media فولڈر منتخب کریں۔</string>
+    <string name="whatsapp_search_hint">واٹس ایپ فائلیں نام سے تلاش کریں…</string>
+    <string name="whatsapp_view_grid">گرڈ ویو</string>
+    <string name="whatsapp_view_list">لسٹ ویو</string>
+    <string name="whatsapp_destination_path_label">DataRecoveryPro/WhatsAppRecovered/</string>
+    <string name="whatsapp_saving_to_path">تصدیق شدہ فائلیں DataRecoveryPro/WhatsAppRecovered/ میں محفوظ ہوں گی</string>
+
+    <string name="whatsapp_backup_checker_title">مقامی بیک اپ کی معلومات</string>
+    <string name="whatsapp_backup_checker_subtitle">اصل فائلوں میں تبدیلی یا انکرپشن بائی پاس کیے بغیر قابل رسائی واٹس ایپ بیک اپ (msgstore*.crypt*) کی جانچ کرتا ہے۔</string>
+    <string name="whatsapp_check_backups_cta">قابل رسائی بیک اپ اسکین کریں</string>
+    <string name="whatsapp_backup_status_label">بیک اپ دستیابی کی حیثیت</string>
+    <string name="whatsapp_backup_status_found">بیک اپ مل گیا</string>
+    <string name="whatsapp_backup_status_available">انکرپٹڈ بیک اپ</string>
+    <string name="whatsapp_backup_status_not_found">بیک اپ نہیں ملا</string>
+    <string name="whatsapp_backup_status_access_required">رسائی درکار ہے</string>
+    <string name="whatsapp_backup_status_unsupported">غیر معاون فارمیٹ</string>
+    <string name="whatsapp_backup_count_format">%1$d بیک اپ فائل(ز) ملیں</string>
+    <string name="whatsapp_backup_name_label">بیک اپ فائل</string>
+    <string name="whatsapp_backup_date_label">آخری ترمیم</string>
+    <string name="whatsapp_backup_size_label">فائل کا سائز</string>
+    <string name="whatsapp_backup_encryption_label">بیک اپ فارمیٹ</string>
+    <string name="whatsapp_backup_source_label">فولڈر ذریعہ</string>
+    <string name="whatsapp_backup_copy_button">تصدیق شدہ کاپی WhatsAppRecovered/ میں محفوظ کریں</string>
+    <string name="whatsapp_backup_empty_hint">اگر اسکوپڈ اسٹوریج کی وجہ سے بیک اپ نظر نہ آئیں تو SAF کے ذریعے Android/media/com.whatsapp/WhatsApp/Databases منتخب کریں۔</string>
+    <string name="whatsapp_encrypted_security_notice">یہ واٹس ایپ بیک اپ انکرپٹڈ ہے۔ اپنا اصل واٹس ایپ اکاؤنٹ اور آفیشل واٹس ایپ ریسٹور عمل مطلوبہ پاس ورڈ یا انکرپشن کلید کے ساتھ استعمال کریں۔</string>
+    <string name="whatsapp_official_restore_title">آفیشل انکرپٹڈ بیک اپ بحالی گائیڈ</string>
+    <string name="whatsapp_official_restore_body">واٹس ایپ کے مقامی بیک اپ (.crypt12 / .crypt14 / .crypt15) اینڈ ٹو اینڈ انکرپٹڈ ہوتے ہیں اور باہر سے ڈیکرپٹ نہیں کیے جا سکتے۔\n\n1. اصل msgstore بیک اپ فائلوں میں کوئی تبدیلی یا نام تبدیلی نہ کریں۔\n2. بیک اپ کو WhatsApp/Databases یا گوگل اکاؤنٹ کلاؤڈ بیک اپ میں محفوظ رکھیں۔\n3. واٹس ایپ کھولیں، اپنا اصل فون نمبر تصدیق کریں اور Restore پر ٹیپ کریں۔\n4. اگر اینڈ ٹو اینڈ انکرپٹڈ بیک اپ فعال ہو تو واٹس ایپ کے اندر اپنی 64 ہندسوں کی کلید یا پاس ورڈ درج کریں۔</string>
+    <string name="whatsapp_open_official_faq">آفیشل ریسٹور گائیڈ</string>
+    <string name="whatsapp_open_whatsapp_app">واٹس ایپ کھولیں</string>
+    <string name="whatsapp_not_installed_notice">اس ڈیوائس پر واٹس ایپ انسٹال نہیں ہے۔</string>
+    <string name="whatsapp_encryption_crypt15">Crypt15 (اینڈ ٹو اینڈ انکرپٹڈ)</string>
+    <string name="whatsapp_encryption_crypt14">Crypt14 (انکرپٹڈ بیک اپ)</string>
+    <string name="whatsapp_encryption_crypt12">Crypt12 (انکرپٹڈ بیک اپ)</string>
+    <string name="whatsapp_encryption_other">انکرپٹڈ واٹس ایپ ڈیٹا بیس</string>
+    <string name="whatsapp_encryption_unsupported">غیر معاون بیک اپ فارمیٹ</string>
+
+    <!-- WhatsApp Recovery Destination & Conflict Dialogs -->
+    <string name="whatsapp_dest_dialog_title">ریکوری منزل منتخب کریں</string>
+    <string name="whatsapp_dest_dialog_body">Storage Access Framework کے ذریعے فولڈر منتخب کریں یا موجودہ منزل (%1$s) میں محفوظ کریں۔</string>
+    <string name="whatsapp_dest_pick_saf">منزل فولڈر منتخب کریں (SAF)</string>
+    <string name="whatsapp_dest_use_current">%1$s میں محفوظ کریں</string>
+    <string name="whatsapp_conflict_title">موجودہ فائل کا ٹکراؤ</string>
+    <string name="whatsapp_conflict_body">منزل پر %1$d فائل(ز) پہلے سے موجود ہیں (مثلاً %2$s)۔ بغیر اجازت اوور رائٹ کیے آگے بڑھنے کا طریقہ منتخب کریں:</string>
+    <string name="whatsapp_conflict_keep_both">دونوں رکھیں (محفوظ نام)</string>
+    <string name="whatsapp_conflict_overwrite">موجودہ تبدیل کریں</string>
+    <string name="whatsapp_error_insufficient_storage">منتخب فائلوں کے لیے اسٹوریج میں کافی جگہ نہیں ہے۔</string>
+    <string name="whatsapp_error_destination_unavailable">منتخب کردہ منزل فولڈر دستیاب یا قابل تحریر نہیں ہے۔</string>
+    <string name="whatsapp_error_scan_access">اینڈرائیڈ اسٹوریج پابندیوں کی وجہ سے کچھ فولڈرز نہیں پڑھے جا سکے۔</string>
+
+    <!-- History Screen WhatsApp Filter -->
+    <string name="history_filter_all">سب</string>
+    <string name="history_filter_whatsapp">واٹس ایپ</string>
+    <string name="history_filter_general">جنرل</string>
+    <string name="history_scan_whatsapp_label">واٹس ایپ میڈیا اسکین</string>
+
+    <!-- Async WhatsApp Scan Engine Progress & Errors -->
+    <string name="whatsapp_start_scan">اسکین شروع کریں</string>
+    <string name="whatsapp_view_results">نتائج دیکھیں (%1$d)</string>
+    <string name="whatsapp_scan_status_scanning">واٹس ایپ اسٹوریج اسکین ہو رہا ہے…</string>
+    <string name="whatsapp_scan_status_completed">اسکین مکمل</string>
+    <string name="whatsapp_scan_status_cancelled">اسکین منسوخ</string>
+    <string name="whatsapp_scan_status_ready">اسکین کے لیے تیار</string>
+    <string name="whatsapp_current_folder_label">فولڈر: %1$s</string>
+    <string name="whatsapp_stat_scanned">اسکین شدہ</string>
+    <string name="whatsapp_stat_images">تصاویر</string>
+    <string name="whatsapp_stat_videos">ویڈیوز</string>
+    <string name="whatsapp_stat_audio">آڈیو</string>
+    <string name="whatsapp_stat_docs">دستاویزات</string>
+    <string name="whatsapp_progress_cancelled_preserved">اسکین منسوخ کر دیا گیا۔ %1$d ملی ہوئی فائلیں محفوظ ہیں۔</string>
+    <string name="whatsapp_progress_completed_summary">%1$d اندراجات جانچے گئے • %2$d میڈیا فائلیں ملیں۔</string>
+    <string name="whatsapp_progress_scanning_entries">%1$d اندراجات کی جانچ جاری ہے…</string>
+    <string name="whatsapp_error_permission_denied">قابل رسائی میڈیا اسکین کرنے کے لیے اسٹوریج کی اجازت یا واٹس ایپ SAF فولڈر درکار ہے۔</string>
+    <string name="whatsapp_error_folder_revoked">فولڈر تک رسائی منسوخ یا محدود ہو گئی (%1$d ناقابل رسائی)۔ براہ کرم SAF کے ذریعے دوبارہ منتخب کریں۔</string>
+    <string name="whatsapp_error_empty_folders">مجاز فولڈرز میں کوئی قابل رسائی واٹس ایپ میڈیا فائل نہیں ملی۔</string>
+    <string name="whatsapp_error_storage_access">اسکوپڈ اسٹوریج پابندیوں کی وجہ سے ایک یا زیادہ واٹس ایپ فولڈرز نہیں پڑھے جا سکے۔</string>
+    <string name="whatsapp_error_metadata_skipped">%1$d ناقابلِ خواندہ یا غیر معاون فائلیں محفوظ طریقے سے نظر انداز کی گئیں۔</string>
+    <string name="whatsapp_error_unexpected">اسکیننگ کے دوران غیر متوقع اسٹوریج خرابی پیش آئی: %1$s</string>
+</resources>
+

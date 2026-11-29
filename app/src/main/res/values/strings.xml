@@ -1,0 +1,294 @@
+<resources>
+    <string name="app_name">Data Recovery Pro</string>
+    <string name="app_subtitle">Smart File Recovery</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_recovery">Recovery</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_close">Close</string>
+    <string name="action_grant">Grant Access</string>
+    <string name="action_select_folder">Select Folder</string>
+    <string name="action_preview">Preview</string>
+    <string name="action_recover">Recover</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Storage Status -->
+    <string name="storage_status_granted">Storage Ready</string>
+    <string name="storage_status_limited">Permission Needed</string>
+    <string name="storage_status_saf_ready">SAF Folder Linked</string>
+    <string name="storage_banner_title_granted">MediaStore &amp; Storage Connected</string>
+    <string name="storage_banner_subtitle_granted">Ready to scan photos, videos, documents, and audio.</string>
+    <string name="storage_banner_title_limited">Enable Storage or SAF Access</string>
+    <string name="storage_banner_subtitle_limited">Grant media permissions or pick a folder to scan real files.</string>
+    <string name="storage_add_saf_folder">Add SAF Scan Folder</string>
+    <string name="storage_saf_linked_count">%1$d SAF folder(s) linked</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_quick_scan_title">Quick Scan</string>
+    <string name="home_quick_scan_subtitle">Fast scan of System Trash, .trashed files &amp; reachable caches</string>
+    <string name="home_quick_scan_cta">Start Quick Scan</string>
+    <string name="home_deep_scan_title">Deep Scan</string>
+    <string name="home_deep_scan_subtitle">Deep carving across Trash, .thumbdata, .thumbnails, caches &amp; SAF trees</string>
+    <string name="home_deep_scan_cta">Launch Deep Scan</string>
+    <string name="home_categories_title">Recovery Categories</string>
+    <string name="home_recent_scans_title">Recent Scans</string>
+    <string name="home_recovery_history_title">Recovery History</string>
+    <string name="home_view_all">View All</string>
+    <string name="home_no_recent_scans">No scans recorded yet. Run Quick Scan or Deep Scan to begin.</string>
+    <string name="home_no_recovery_history">Recovered files will appear here once saved and verified.</string>
+    <string name="home_files_count_format">%1$d files</string>
+
+    <!-- Categories -->
+    <string name="category_all">All</string>
+    <string name="category_photos">Photos</string>
+    <string name="category_videos">Videos</string>
+    <string name="category_documents">Documents</string>
+    <string name="category_audio">Audio</string>
+
+    <!-- Scan Launcher & Scanning Screen -->
+    <string name="scan_launcher_title">Smart Scan Engine</string>
+    <string name="scan_launcher_subtitle">Choose scan depth and target file category</string>
+    <string name="scan_target_category">Target Category</string>
+    <string name="scan_in_progress_quick">Quick Scan in Progress</string>
+    <string name="scan_in_progress_deep">Deep Scan in Progress</string>
+    <string name="scan_completed">Scan Complete</string>
+    <string name="scan_cancelled">Scan Cancelled</string>
+    <string name="scan_files_examined">Files Examined</string>
+    <string name="scan_images_found">Images Found</string>
+    <string name="scan_videos_found">Videos Found</string>
+    <string name="scan_documents_found">Documents Found</string>
+    <string name="scan_audio_found">Audio Found</string>
+    <string name="scan_cancel_button">Cancel Scan</string>
+    <string name="scan_view_results">View Results (%1$d)</string>
+    <string name="scan_current_source">Examining: %1$s</string>
+
+    <!-- Recovery Results Screen -->
+    <string name="results_title">Recovery Results</string>
+    <string name="results_select_all">Select All</string>
+    <string name="results_deselect_all">Deselect All</string>
+    <string name="results_filter">Filter</string>
+    <string name="results_sort">Sort</string>
+    <string name="results_sort_date_desc">Newest First</string>
+    <string name="results_sort_size_desc">Largest First</string>
+    <string name="results_sort_name_asc">Name (A–Z)</string>
+    <string name="results_recover_selected">Recover Selected (%1$d)</string>
+    <string name="results_empty_title">No Deleted or Cached Files Found</string>
+    <string name="results_empty_subtitle">Android blocks raw disk access to permanently erased files unless they are in System Trash, .thumbnails, or app caches. Link DCIM, Pictures, or Android/media via SAF to inspect hidden folders, or switch to All Device Storage.</string>
+    <string name="results_selected_summary">%1$d selected • %2$s</string>
+    <string name="results_trashed_badge">Trashed</string>
+    <string name="results_cache_badge">Cache/Orphan</string>
+    <string name="results_saf_badge">SAF</string>
+    <string name="results_mediastore_badge">MediaStore</string>
+    <string name="scan_scope_title">Scan Scope</string>
+    <string name="scan_scope_deleted_only">Deleted, Trash &amp; Caches</string>
+    <string name="scan_scope_deleted_desc">Excludes active gallery files; targets System Trash, .trashed files, .thumbnails &amp; caches</string>
+    <string name="scan_scope_all_storage">All Device Storage</string>
+    <string name="scan_scope_all_desc">Includes active gallery media alongside trash &amp; cache artifacts</string>
+    <string name="results_source_all">All Found</string>
+    <string name="results_source_deleted">Trash / Deleted</string>
+    <string name="results_source_cache">Cache / Hidden</string>
+    <string name="results_source_active">Active Media</string>
+    <string name="results_empty_grant_permission_cta">Grant Media Permission &amp; Rescan</string>
+    <string name="results_empty_select_saf_cta">Select Hidden / Storage Folder (SAF)</string>
+    <string name="results_empty_scan_all_cta">Scan All Device Files Instead</string>
+
+    <!-- File Preview Screen -->
+    <string name="preview_title">File Preview</string>
+    <string name="preview_file_name">File Name</string>
+    <string name="preview_file_size">File Size</string>
+    <string name="preview_format">Format</string>
+    <string name="preview_source">Source</string>
+    <string name="preview_modified_date">Modified Date</string>
+    <string name="preview_dimensions">Resolution / Details</string>
+    <string name="preview_eligibility">Recovery Eligibility</string>
+    <string name="preview_eligible_ready">Eligible • Readable Stream Verified</string>
+    <string name="preview_eligible_unavailable">Unavailable • Stream Unreadable</string>
+    <string name="preview_recover_this">Recover This File</string>
+    <string name="preview_play">Play</string>
+    <string name="preview_pause">Pause</string>
+    <string name="preview_video_error">Unable to play this video format on device.</string>
+    <string name="preview_audio_track">Audio Track Preview</string>
+    <string name="preview_document_info">Document Metadata &amp; Snippet</string>
+    <string name="preview_not_found">File details not found.</string>
+
+    <!-- Recovery Progress Screen -->
+    <string name="progress_title">Recovery Progress</string>
+    <string name="progress_recovering">Recovering &amp; Verifying Files…</string>
+    <string name="progress_finished">Recovery Complete</string>
+    <string name="progress_current_file">Processing: %1$s</string>
+    <string name="progress_success_count">Verified Saved</string>
+    <string name="progress_failed_count">Failed</string>
+    <string name="progress_destination">Recovery Destination</string>
+    <string name="progress_view_history">View Recovery History</string>
+    <string name="progress_back_to_results">Back to Results</string>
+
+    <!-- History Screen -->
+    <string name="history_title">History</string>
+    <string name="history_tab_recoveries">Recovered Files</string>
+    <string name="history_tab_scans">Scan Sessions</string>
+    <string name="history_clear_confirm_title">Clear History?</string>
+    <string name="history_clear_confirm_body">This removes saved scan and recovery logs from the local Room database. Already recovered files on storage remain untouched.</string>
+    <string name="history_status_success">Verified</string>
+    <string name="history_status_failed">Failed</string>
+    <string name="history_scan_quick_label">Quick Scan</string>
+    <string name="history_scan_deep_label">Deep Scan</string>
+    <string name="history_scan_summary">%1$d examined • %2$d found</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_theme_dark">Dark Mode</string>
+    <string name="settings_theme_light">Light Mode</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_theme_preview_title">Theme Preview</string>
+    <string name="settings_theme_preview_subtitle">Electric Blue &amp; Deep Violet 3D Palette</string>
+    <string name="settings_general_section">Preferences &amp; Storage</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">System Default</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_language_ur">اردو (Urdu RTL)</string>
+    <string name="settings_scan_prefs">Scan Preferences</string>
+    <string name="settings_scan_include_thumbs">Include Thumbnails &amp; Previews</string>
+    <string name="settings_scan_include_caches">Scan App Caches in Deep Scan</string>
+    <string name="settings_scan_min_size">Skip Tiny Files (&lt; 4 KB)</string>
+    <string name="settings_recovery_destination">Recovery Destination</string>
+    <string name="settings_default_destination">Downloads/DataRecoveryPro</string>
+    <string name="settings_reset_destination">Reset to Default</string>
+    <string name="settings_storage_permissions">Storage Permissions</string>
+    <string name="settings_recovery_history">Recovery History</string>
+    <string name="settings_about_section">Legal &amp; Information</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_privacy_policy_body">Data Recovery Pro operates 100% locally on your device. Scanned file metadata, thumbnails, and recovery logs stay in your private local Room database and Preferences DataStore. No files, contacts, or personal data are uploaded or shared externally.</string>
+    <string name="settings_about_app">About App</string>
+    <string name="settings_about_body">Data Recovery Pro v1.0\nSmart File Recovery built with Jetpack Compose, Material 3, Room Database, Preferences DataStore, MediaStore, and Storage Access Framework.</string>
+    <string name="settings_color_electric_blue">Electric Blue</string>
+    <string name="settings_color_royal_blue">Royal Blue</string>
+    <string name="settings_color_deep_violet">Deep Violet</string>
+    <string name="settings_color_purple">Purple</string>
+    <string name="settings_current_recovery_path">Current Recovery Path</string>
+    <string name="settings_change_destination">Change Destination</string>
+    <string name="settings_toggle_on">ON</string>
+    <string name="settings_toggle_off">OFF</string>
+    <string name="settings_about_support_section">About &amp; Support</string>
+    <string name="settings_app_version">App Version</string>
+    <string name="settings_send_feedback">Send Feedback</string>
+    <string name="settings_feedback_subject">Data Recovery Pro Feedback (v%1$s)</string>
+    <string name="settings_feedback_body">Hello Data Recovery Pro Team,\n\nDevice Info &amp; Feedback:\n</string>
+    <string name="settings_feedback_no_email_title">Send Feedback</string>
+    <string name="settings_feedback_no_email_body">No email app is configured on this device. You can reach support at support@datarecoverypro.app.</string>
+    <string name="settings_share_app">Share App</string>
+    <string name="settings_share_app_text">Check out Data Recovery Pro on Google Play: https://play.google.com/store/apps/details?id=%1$s</string>
+    <string name="settings_share_chooser_title">Share Data Recovery Pro</string>
+
+    <!-- WhatsApp Recovery Module -->
+    <string name="whatsapp_card_title">WhatsApp Recovery</string>
+    <string name="whatsapp_card_subtitle">Recover Accessible WhatsApp Media</string>
+    <string name="whatsapp_card_cta">Scan</string>
+    <string name="whatsapp_card_badge">Media &amp; Backups</string>
+    <string name="whatsapp_screen_title">WhatsApp Recovery</string>
+    <string name="whatsapp_screen_subtitle">Scoped Storage &amp; SAF Scanner • Saves to DataRecoveryPro/WhatsAppRecovered/</string>
+    <string name="whatsapp_tab_media">All WhatsApp Media</string>
+    <string name="whatsapp_tab_backups">Local Backup Information</string>
+
+    <string name="whatsapp_cat_media">All WhatsApp Media</string>
+    <string name="whatsapp_cat_photos">WhatsApp Photos</string>
+    <string name="whatsapp_cat_videos">WhatsApp Videos</string>
+    <string name="whatsapp_cat_audio">WhatsApp Audio</string>
+    <string name="whatsapp_cat_documents">WhatsApp Documents</string>
+
+    <string name="whatsapp_scan_button">Scan WhatsApp Media</string>
+    <string name="whatsapp_scan_cancel">Cancel Scan</string>
+    <string name="whatsapp_scanning_source">Scanning: %1$s</string>
+    <string name="whatsapp_select_folder_button">Select WhatsApp Folder</string>
+    <string name="whatsapp_linked_folders_badge">%1$d WhatsApp SAF folder(s)</string>
+    <string name="whatsapp_permission_banner_title">Grant Media Access or Select WhatsApp Folder</string>
+    <string name="whatsapp_permission_banner_body">On Android 11+, WhatsApp stores files in Android/media/com.whatsapp/WhatsApp/Media/ or WhatsApp Business. Grant media permission or pick the folder via SAF.</string>
+    <string name="whatsapp_empty_media_title">No Accessible WhatsApp Media Found Yet</string>
+    <string name="whatsapp_empty_media_subtitle">Tap Scan WhatsApp Media or select your WhatsApp/Media folder through Storage Access Framework.</string>
+    <string name="whatsapp_search_hint">Search WhatsApp files by name…</string>
+    <string name="whatsapp_view_grid">Grid View</string>
+    <string name="whatsapp_view_list">List View</string>
+    <string name="whatsapp_destination_path_label">DataRecoveryPro/WhatsAppRecovered/</string>
+    <string name="whatsapp_saving_to_path">Saves verified files to DataRecoveryPro/WhatsAppRecovered/</string>
+
+    <string name="whatsapp_backup_checker_title">Local Backup Information</string>
+    <string name="whatsapp_backup_checker_subtitle">Detects accessible WhatsApp database files (msgstore*.crypt*) without modifying originals or bypassing encryption.</string>
+    <string name="whatsapp_check_backups_cta">Scan Accessible Backups</string>
+    <string name="whatsapp_backup_status_label">Backup Availability Status</string>
+    <string name="whatsapp_backup_status_found">Backup Found</string>
+    <string name="whatsapp_backup_status_available">Encrypted Backup</string>
+    <string name="whatsapp_backup_status_not_found">Backup Not Found</string>
+    <string name="whatsapp_backup_status_access_required">Access Required</string>
+    <string name="whatsapp_backup_status_unsupported">Unsupported Format</string>
+    <string name="whatsapp_backup_count_format">%1$d backup file(s) detected</string>
+    <string name="whatsapp_backup_name_label">Backup File</string>
+    <string name="whatsapp_backup_date_label">Last Modified</string>
+    <string name="whatsapp_backup_size_label">File Size</string>
+    <string name="whatsapp_backup_encryption_label">Backup Format</string>
+    <string name="whatsapp_backup_source_label">Folder Source</string>
+    <string name="whatsapp_backup_copy_button">Save Verified Copy to WhatsAppRecovered/</string>
+    <string name="whatsapp_backup_empty_hint">Pick Android/media/com.whatsapp/WhatsApp/Databases via Select WhatsApp Folder if Android scoped storage hides local backup databases.</string>
+    <string name="whatsapp_encrypted_security_notice">This WhatsApp backup is encrypted. Use your original WhatsApp account and the official WhatsApp restore process with the required password or encryption key.</string>
+    <string name="whatsapp_official_restore_title">Official Encrypted Backup Restore Guide</string>
+    <string name="whatsapp_official_restore_body">WhatsApp local backups (.crypt12 / .crypt14 / .crypt15) are end-to-end encrypted and cannot be decrypted externally.\n\n1. Never modify or rename original msgstore backup files.\n2. Keep your backup intact in WhatsApp/Databases or use your Google Account cloud backup.\n3. Reinstall or open WhatsApp, verify your original phone number, and tap Restore when WhatsApp prompts.\n4. Enter your 64-digit encryption key or backup password inside WhatsApp if end-to-end encrypted backup is enabled.</string>
+    <string name="whatsapp_open_official_faq">Official Restore FAQ</string>
+    <string name="whatsapp_open_whatsapp_app">Open WhatsApp</string>
+    <string name="whatsapp_not_installed_notice">WhatsApp is not installed on this device.</string>
+    <string name="whatsapp_encryption_crypt15">Crypt15 (End-to-End Encrypted)</string>
+    <string name="whatsapp_encryption_crypt14">Crypt14 (Encrypted Backup)</string>
+    <string name="whatsapp_encryption_crypt12">Crypt12 (Encrypted Backup)</string>
+    <string name="whatsapp_encryption_other">Encrypted WhatsApp Database</string>
+    <string name="whatsapp_encryption_unsupported">Unsupported Backup Format</string>
+
+    <!-- WhatsApp Recovery Destination & Conflict Dialogs -->
+    <string name="whatsapp_dest_dialog_title">Choose Recovery Destination</string>
+    <string name="whatsapp_dest_dialog_body">Select a folder via Storage Access Framework or save into your current destination (%1$s).</string>
+    <string name="whatsapp_dest_pick_saf">Pick Destination Folder (SAF)</string>
+    <string name="whatsapp_dest_use_current">Recover to %1$s</string>
+    <string name="whatsapp_conflict_title">Existing File Conflict</string>
+    <string name="whatsapp_conflict_body">%1$d file(s) already exist at the destination (e.g. %2$s). Choose how to proceed without unintended overwrites:</string>
+    <string name="whatsapp_conflict_keep_both">Keep Both (Safe Rename)</string>
+    <string name="whatsapp_conflict_overwrite">Replace Existing</string>
+    <string name="whatsapp_error_insufficient_storage">Insufficient storage space for the selected files.</string>
+    <string name="whatsapp_error_destination_unavailable">Selected destination folder is unavailable or not writable.</string>
+    <string name="whatsapp_error_scan_access">Some folders could not be read due to Android storage restrictions.</string>
+
+    <!-- History Screen WhatsApp Filter -->
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_whatsapp">WhatsApp</string>
+    <string name="history_filter_general">General</string>
+    <string name="history_scan_whatsapp_label">WhatsApp Media Scan</string>
+
+    <!-- Async WhatsApp Scan Engine Progress & Errors -->
+    <string name="whatsapp_start_scan">Start Scan</string>
+    <string name="whatsapp_view_results">View Results (%1$d)</string>
+    <string name="whatsapp_scan_status_scanning">Scanning WhatsApp Storage…</string>
+    <string name="whatsapp_scan_status_completed">Scan Complete</string>
+    <string name="whatsapp_scan_status_cancelled">Scan Cancelled</string>
+    <string name="whatsapp_scan_status_ready">Ready to Scan</string>
+    <string name="whatsapp_current_folder_label">Folder: %1$s</string>
+    <string name="whatsapp_stat_scanned">Scanned</string>
+    <string name="whatsapp_stat_images">Images</string>
+    <string name="whatsapp_stat_videos">Videos</string>
+    <string name="whatsapp_stat_audio">Audio</string>
+    <string name="whatsapp_stat_docs">Docs</string>
+    <string name="whatsapp_progress_cancelled_preserved">Scan cancelled. Preserved %1$d discovered file(s).</string>
+    <string name="whatsapp_progress_completed_summary">Scanned %1$d entries • Found %2$d media file(s).</string>
+    <string name="whatsapp_progress_scanning_entries">Examined %1$d entries…</string>
+    <string name="whatsapp_error_permission_denied">Storage permission or WhatsApp SAF folder access is required to scan accessible media.</string>
+    <string name="whatsapp_error_folder_revoked">Folder access was revoked or restricted (%1$d inaccessible). Re-select the WhatsApp folder via SAF.</string>
+    <string name="whatsapp_error_empty_folders">No accessible WhatsApp media files were found in the authorized folders.</string>
+    <string name="whatsapp_error_storage_access">Unable to read one or more WhatsApp storage locations due to scoped storage restrictions.</string>
+    <string name="whatsapp_error_metadata_skipped">Skipped %1$d unreadable or unsupported file(s) safely.</string>
+    <string name="whatsapp_error_unexpected">An unexpected storage error occurred while scanning: %1$s</string>
+</resources>
+

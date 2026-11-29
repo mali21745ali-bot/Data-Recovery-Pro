@@ -1,0 +1,77 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Dark Mode Palette (Exact Specification)
+val DarkMainBackground = Color(0xFF080D1C)
+val DarkSecondaryBackground = Color(0xFF101A30)
+val DarkCardBackground = Color(0xFF172440)
+val DarkPrimaryBlue = Color(0xFF318BFF)
+val DarkElectricBlue = Color(0xFF4C9EFF)
+val DarkDeepPurple = Color(0xFF773BDB)
+val DarkViolet = Color(0xFF9B65FF)
+val DarkPrimaryText = Color(0xFFFFFFFF)
+val DarkSecondaryText = Color(0xFFAAB8D0)
+val DarkBorder = Color(0xFF293B60)
+val DarkGlassOverlay = Color(0x1FFFFFFF)
+val DarkGlowBlue = Color(0x55318BFF)
+val DarkGlowPurple = Color(0x55773BDB)
+
+// Light Mode Palette (Exact Specification)
+val LightMainBackground = Color(0xFFF5F7FF)
+val LightSecondaryBackground = Color(0xFFFFFFFF)
+val LightCardBackground = Color(0xFFFFFFFF)
+val LightPrimaryBlue = Color(0xFF286DEB)
+val LightElectricBlue = Color(0xFF448CFF)
+val LightDeepPurple = Color(0xFF7041C9)
+val LightViolet = Color(0xFF8959EA)
+val LightPrimaryText = Color(0xFF17213B)
+val LightSecondaryText = Color(0xFF69758D)
+val LightBorder = Color(0xFFE0E6F2)
+val LightGlassOverlay = Color(0xCCF5F7FF)
+val LightGlowBlue = Color(0x33286DEB)
+val LightGlowPurple = Color(0x337041C9)
+
+// Shared Royal & Lavender Accents
+val RoyalBlueAccent = Color(0xFF286DEB)
+val DarkRoyalBlue = Color(0xFF2B62E6)
+val SoftLavender = Color(0xFFCBB6FF)
+val SoftLavenderMuted = Color(0xFFE8E2FF)
+val LightLavenderTint = Color(0xFFF0ECFF)
+val LightIceBlueTint = Color(0xFFEBF2FF)
+val DarkGlassSurface = Color(0xE6121D38)
+val LightGlassSurface = Color(0xF2FFFFFF)
+
+// Semantic Status Colors
+val DarkSuccess = Color(0xFF2CE5A7)
+val LightSuccess = Color(0xFF139E70)
+val DarkWarning = Color(0xFFFFB74D)
+val LightWarning = Color(0xFFD97706)
+val DarkError = Color(0xFFFF5E7E)
+val LightError = Color(0xFFD93052)
+
+// Category 3D Icon Gradients
+val PhotoGradientStartDark = Color(0xFF318BFF)
+val PhotoGradientEndDark = Color(0xFF5D5FEF)
+val VideoGradientStartDark = Color(0xFF773BDB)
+val VideoGradientEndDark = Color(0xFFB36CFF)
+val DocumentGradientStartDark = Color(0xFF2A62FF)
+val DocumentGradientEndDark = Color(0xFF7041C9)
+val AudioGradientStartDark = Color(0xFF4C9EFF)
+val AudioGradientEndDark = Color(0xFF9B65FF)
+
+val PhotoGradientStartLight = Color(0xFF286DEB)
+val PhotoGradientEndLight = Color(0xFF525CEB)
+val VideoGradientStartLight = Color(0xFF7041C9)
+val VideoGradientEndLight = Color(0xFF9D6BFF)
+val DocumentGradientStartLight = Color(0xFF1F54C9)
+val DocumentGradientEndLight = Color(0xFF6242C9)
+val AudioGradientStartLight = Color(0xFF448CFF)
+val AudioGradientEndLight = Color(0xFF8959EA)
+
+// WhatsApp Module Subtle Accents (paired with 3D Blue & Purple Theme)
+val DarkWhatsAppGreen = Color(0xFF25D366)
+val LightWhatsAppGreen = Color(0xFF159947)
+val DarkWhatsAppGlow = Color(0x4025D366)
+val LightWhatsAppGlow = Color(0x2E159947)
+
