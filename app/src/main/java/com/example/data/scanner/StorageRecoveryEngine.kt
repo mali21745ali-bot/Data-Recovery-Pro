@@ -474,6 +474,13 @@ class StorageRecoveryEngine(
                 throw SecurityException("MediaStore read denied")
             } catch (_: Exception) {
             }
+
+            // MATCH_ONLY must never fall back to a normal query. A legacy query
+            // returns ordinary (non-trashed) media too; the caller would then
+            // mislabel those active files as deleted because it requested
+            // MATCH_ONLY. On OEM providers that reject the trashed query, skip
+            // this pass rather than reporting existing files as recoverable.
+            if (matchTrashedMode == MediaStore.MATCH_ONLY) return null
         }
 
         val safeProjection = projection.filterNot {
