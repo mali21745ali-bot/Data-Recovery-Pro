@@ -475,12 +475,14 @@ class StorageRecoveryEngine(
             } catch (_: Exception) {
             }
 
-            // MATCH_ONLY must never fall back to a normal query. A legacy query
-            // returns ordinary (non-trashed) media too; the caller would then
-            // mislabel those active files as deleted because it requested
-            // MATCH_ONLY. On OEM providers that reject the trashed query, skip
-            // this pass rather than reporting existing files as recoverable.
-            if (matchTrashedMode == MediaStore.MATCH_ONLY) return null
+            // MATCH_ONLY must never fall back to an unfiltered query. On some OEM
+            // MediaProviders an unsupported Bundle is silently ignored by legacy
+            // queries; treating those ordinary rows as deleted would create false
+            // recovery results. The MATCH_INCLUDE pass below can safely fall back
+            // because it checks the explicit IS_TRASHED column before classification.
+            if (matchTrashedMode == MediaStore.MATCH_ONLY) {
+                return null
+            }
         }
 
         val safeProjection = projection.filterNot {
@@ -584,7 +586,7 @@ class StorageRecoveryEngine(
                     while (c.moveToNext()) {
                         currentCoroutineContext().ensureActive()
                         val id = c.getLong(idCol)
-                        if (!seenIds.add(id)) continue
+                        if (seenIds.contains(id)) continue
                         onExamined()
 
                         val name = if (nameCol >= 0) c.getString(nameCol) ?: "file_$id" else "file_$id"
@@ -595,8 +597,10 @@ class StorageRecoveryEngine(
                         } else {
                             relPath.ifBlank { dataPath }
                         }
-                        val isMsTrashed = (trashedCol >= 0 && c.getInt(trashedCol) == 1) ||
-                            (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && trashedMode == MediaStore.MATCH_ONLY)
+                        // Only trust the explicit provider flag here. MATCH_ONLY rows
+                        // are guaranteed to be trash-only because that query is not
+                        // allowed to fall back to an unfiltered legacy query.
+                        val isMsTrashed = trashedCol >= 0 && c.getInt(trashedCol) == 1
                         val isPending = pendingCol >= 0 && c.getInt(pendingCol) == 1
 
                         val isTrashedFile = isMsTrashed || isTrashedArtifactName(name) || isTrashPath(combinedPath)
@@ -610,6 +614,7 @@ class StorageRecoveryEngine(
                         val size = if (isTrashedFile && rawSize <= 0L) resolveMediaStoreSize(contentUri, rawSize) else rawSize
                         val effectiveMin = if (isTrashedFile) minOf(minBytes, 512L) else minBytes
                         if (size < effectiveMin) continue
+                        if (!seenIds.add(id)) continue
 
                         val dateMod = if (dateCol >= 0) c.getLong(dateCol) else 0L
                         val mime = if (mimeCol >= 0) c.getString(mimeCol) ?: defaultMimeFor(category) else defaultMimeFor(category)
@@ -712,7 +717,7 @@ class StorageRecoveryEngine(
                     while (c.moveToNext()) {
                         currentCoroutineContext().ensureActive()
                         val id = c.getLong(idCol)
-                        if (!seenIds.add(id)) continue
+                        if (seenIds.contains(id)) continue
                         onExamined()
 
                         val name = if (nameCol >= 0) c.getString(nameCol) ?: continue else continue
@@ -726,8 +731,7 @@ class StorageRecoveryEngine(
                         } else {
                             relPath.ifBlank { dataPath }
                         }
-                        val isMsTrashed = (trashedCol >= 0 && c.getInt(trashedCol) == 1) ||
-                            (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && trashedMode == MediaStore.MATCH_ONLY)
+                        val isMsTrashed = trashedCol >= 0 && c.getInt(trashedCol) == 1
                         val isPending = pendingCol >= 0 && c.getInt(pendingCol) == 1
 
                         val isTrashedFile = isMsTrashed || isTrashedArtifactName(name) || isTrashPath(combinedPath)
@@ -741,6 +745,7 @@ class StorageRecoveryEngine(
                         val size = if (isTrashedFile && rawSize <= 0L) resolveMediaStoreSize(contentUri, rawSize) else rawSize
                         val effectiveMin = if (isTrashedFile) minOf(minBytes, 512L) else minBytes
                         if (size < effectiveMin) continue
+                        if (!seenIds.add(id)) continue
 
                         val dateMod = if (dateCol >= 0) c.getLong(dateCol) else 0L
                         val ext = name.substringAfterLast('.', "").lowercase()
@@ -847,7 +852,7 @@ class StorageRecoveryEngine(
                     while (c.moveToNext()) {
                         currentCoroutineContext().ensureActive()
                         val id = c.getLong(idCol)
-                        if (!seenIds.add(id)) continue
+                        if (seenIds.contains(id)) continue
                         onExamined()
 
                         val rawName = if (nameCol >= 0) c.getString(nameCol) ?: "" else ""
@@ -863,8 +868,9 @@ class StorageRecoveryEngine(
                             relPath.ifBlank { dataPath }
                         }
 
-                        val isMsTrashed = (trashedCol >= 0 && c.getInt(trashedCol) == 1) ||
-                            (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && trashedMode == MediaStore.MATCH_ONLY)
+                        // Trust the provider's explicit flag only. Some OEM MediaProviders
+                        // silently ignore MATCH_ONLY and return ordinary, active media rows.
+                        val isMsTrashed = trashedCol >= 0 && c.getInt(trashedCol) == 1
                         val isPending = pendingCol >= 0 && c.getInt(pendingCol) == 1
 
                         val isTrashedFile = isMsTrashed || isTrashedArtifactName(name) || isTrashPath(combinedPath)
@@ -873,20 +879,22 @@ class StorageRecoveryEngine(
                         val contentUri = ContentUris.withAppendedId(filesUri, id)
                         val dateMod = if (dateCol >= 0) c.getLong(dateCol) else 0L
 
-                        if (scanType == ScanType.DEEP && includeThumbnails && isThumbdataContainerName(name)) {
-                            carveImagesFromUri(
-                                sourceUri = contentUri,
-                                sourceName = name,
-                                dateModifiedSeconds = dateMod,
-                                carvedDir = carvedDir,
-                                targetCategory = targetCategory,
-                                onFound = onFound
-                            )
-                            continue
-                        }
-
                         if (!includeThumbnails && !isTrashedFile && isThumbnailArtifact(combinedPath, name)) continue
                         if (onlyDeletedOrCached && !isTrashedFile && !isCacheOrThumb) continue
+
+                        if (scanType == ScanType.DEEP && includeThumbnails && isThumbdataContainerName(name)) {
+                            if (seenIds.add(id)) {
+                                carveImagesFromUri(
+                                    sourceUri = contentUri,
+                                    sourceName = name,
+                                    dateModifiedSeconds = dateMod,
+                                    carvedDir = carvedDir,
+                                    targetCategory = targetCategory,
+                                    onFound = onFound
+                                )
+                            }
+                            continue
+                        }
 
                         val mime = if (mimeCol >= 0) c.getString(mimeCol) ?: "" else ""
                         val classified = classifyFile(mime, name)
@@ -900,6 +908,7 @@ class StorageRecoveryEngine(
                         val size = if (isTrashedFile && rawSize <= 0L) resolveMediaStoreSize(contentUri, rawSize) else rawSize
                         val effectiveMin = if (isTrashedFile) minOf(minBytes, 512L) else minBytes
                         if (size < effectiveMin) continue
+                        if (!seenIds.add(id)) continue
 
                         val ext = name.substringAfterLast('.', "").lowercase().ifBlank { magic?.extension ?: "" }
                         val resolvedMime = mime.ifBlank {

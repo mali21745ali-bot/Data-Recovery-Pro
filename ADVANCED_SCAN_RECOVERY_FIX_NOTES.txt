@@ -1,0 +1,13 @@
+Data Recovery Pro - Advanced Scan Engine Correction
+
+Changes in this revision:
+1. MediaStore scan passes no longer mark a file ID as processed before checking whether the row is actually trashed/hidden/cache eligible. This prevents an OEM provider that silently ignores MATCH_ONLY from causing active rows to suppress the later MATCH_INCLUDE pass.
+2. The cross-category MediaStore.Files scan no longer assumes every MATCH_ONLY result is trashed. It trusts the explicit IS_TRASHED flag or independently verified trash path/name markers, avoiding false deleted-file results on devices with non-standard MediaProvider behavior.
+3. Deep-scan thumbdata carving now happens only after the deleted/cache scope filter, so ordinary active thumbdata is not presented as a deleted recovery result in Deleted & Cached mode.
+4. MediaStore IDs are marked processed only after the row passes eligibility and size checks, allowing a later query pass to process a valid trashed row.
+
+Important Android limitation:
+This is best-effort scanning of data the app is permitted to access (for example, MediaStore trash entries, accessible trash folders, thumbnails and caches). Android 11 scoped storage and device encryption prevent an ordinary non-root app from scanning raw internal flash or restoring every permanently deleted file. A file that is no longer indexed and has no accessible copy cannot be guaranteed recoverable.
+
+Build status:
+Source changes are packaged but have not been built or tested on a physical Samsung Galaxy A50 in this environment. Run the GitHub Actions workflow and test the resulting APK on the phone.
