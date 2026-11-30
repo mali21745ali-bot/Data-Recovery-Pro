@@ -25,6 +25,18 @@ jobs:
         run: |
           printf 'GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE\n' > .env.example
 
+      - name: Generate Debug Keystore
+        run: |
+          keytool -genkeypair -v \
+            -keystore debug.keystore \
+            -storepass android \
+            -alias androiddebugkey \
+            -keypass android \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -dname "CN=Android Debug,O=Android,C=US"
+
       - name: Install Gradle
         run: |
           wget https://services.gradle.org/distributions/gradle-9.3.1-bin.zip
